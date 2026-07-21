@@ -6,7 +6,7 @@ import { NotFound } from "@/pages/NotFound"
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route path="/" element={<Dashboard />} />
         <Route path="/course/:id" element={<CourseDetail />} />
